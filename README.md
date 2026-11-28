@@ -1,4 +1,4 @@
-# YEL 2026 -konseptiprototyyppi (Elo)
+# YEL 2026 -konseptiprototyyppi
 
 Luottamuksellinen konseptiprototyyppi. Avautuu salasanalla.
 
